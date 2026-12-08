@@ -1,0 +1,10 @@
+[project]
+name = "grounded-or-not"
+version = "0.1.0"
+description = "A deterministic baseline for checking answer claims against a reference"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

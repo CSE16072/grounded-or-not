@@ -1,0 +1,17 @@
+[
+  {
+    "name": "supported",
+    "reference": "The library opens at 9 AM on weekdays.",
+    "answer": "The library opens at 9 AM on weekdays."
+  },
+  {
+    "name": "unsupported",
+    "reference": "The library opens at 9 AM on weekdays.",
+    "answer": "The library offers free parking."
+  },
+  {
+    "name": "partially supported",
+    "reference": "The handbook says requests take 7 business days.",
+    "answer": "Requests take 7 business days, but approvals are automatic."
+  }
+]
